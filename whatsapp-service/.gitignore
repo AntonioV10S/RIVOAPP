@@ -1,0 +1,11 @@
+# Dependencias
+/node_modules
+
+# Variables de entorno (contienen el token secreto — nunca subir a git)
+.env
+
+# Sesiones de WhatsApp vinculadas (datos sensibles del negocio)
+/sessions
+
+# Logs
+npm-debug.log*
